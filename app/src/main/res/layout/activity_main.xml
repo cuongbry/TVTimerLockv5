@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TVTimerLock - NMC"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <LinearLayout
+            android:layout_width="440dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Giới hạn mỗi ngày (phút):"
+                android:textColor="#E0E0E0"
+                android:textSize="19sp" />
+
+            <EditText
+                android:id="@+id/etMinutes"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:text="30"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#BB86FC"
+                android:textAlignment="center"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="440dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Mã PIN mở khóa:"
+                android:textColor="#E0E0E0"
+                android:textSize="19sp" />
+
+            <EditText
+                android:id="@+id/etPin"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:inputType="numberPassword"
+                android:maxLength="4"
+                android:text="0000"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#BB86FC"
+                android:textAlignment="center"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="12dp">
+
+            <Button
+                android:id="@+id/btnStart"
+                android:layout_width="260dp"
+                android:layout_height="54dp"
+                android:text="BẮT ĐẦU ĐẾM NGƯỢC"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="#03DAC5"
+                android:textColor="#000000"
+                android:focusable="true"
+                android:layout_marginEnd="12dp" />
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="160dp"
+                android:layout_height="54dp"
+                android:text="RESET NGAY"
+                android:textSize="15sp"
+                android:backgroundTint="#3700B3"
+                android:textColor="#FFFFFF"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trạng thái: Chưa kích hoạt (Tự động reset vào ngày hôm sau)"
+            android:textColor="#AAAAAA"
+            android:textSize="15sp"
+            android:layout_marginBottom="20dp" />
+
+        <View
+            android:layout_width="600dp"
+            android:layout_height="1dp"
+            android:background="#333333"
+            android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnSettings"
+                android:layout_width="170dp"
+                android:layout_height="48dp"
+                android:text="CÀI ĐẶT"
+                android:textSize="15sp"
+                android:backgroundTint="#018786"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:focusable="true"
+                android:layout_marginEnd="12dp" />
+
+            <Button
+                android:id="@+id/btnAbout"
+                android:layout_width="170dp"
+                android:layout_height="48dp"
+                android:text="THÔNG TIN"
+                android:textSize="15sp"
+                android:backgroundTint="#2C2C2C"
+                android:textColor="#FFFFFF"
+                android:focusable="true"
+                android:layout_marginEnd="12dp" />
+
+            <Button
+                android:id="@+id/btnDonate"
+                android:layout_width="180dp"
+                android:layout_height="48dp"
+                android:text="DONATE TÁC GIẢ"
+                android:textSize="15sp"
+                android:backgroundTint="#BB86FC"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:focusable="true" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

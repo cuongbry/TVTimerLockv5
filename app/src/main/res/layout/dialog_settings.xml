@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1E1E1E"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CÀI ĐẶT THÔNG BÁO KHÓA"
+        android:textColor="#03DAC5"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tiêu đề thông báo (chữ lớn màu đỏ):"
+        android:textColor="#E0E0E0"
+        android:textSize="15sp"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etLockTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="HẾT GIỜ XEM TIVI HÔM NAY!"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#777777"
+        android:backgroundTint="#BB86FC"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nội dung thông báo chi tiết:"
+        android:textColor="#E0E0E0"
+        android:textSize="15sp"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etLockMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Đã đến giờ nghỉ ngơi. Thời gian sẽ tự động reset vào ngày mai, hoặc nhập mã PIN để tiếp tục."
+        android:textColor="#FFFFFF"
+        android:textColorHint="#777777"
+        android:backgroundTint="#BB86FC"
+        android:textSize="16sp"
+        android:minLines="2"
+        android:gravity="top|start" />
+
+</LinearLayout>
